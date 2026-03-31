@@ -1,4 +1,4 @@
-package com.snpdriver
+package com.kumarrit82291.snpdriver
 
 import android.app.Application
 import android.content.res.Configuration
